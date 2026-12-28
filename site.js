@@ -35,3 +35,24 @@ function syncLanguageLink() {
 }
 syncLanguageLink();
 window.addEventListener("hashchange", syncLanguageLink);
+
+// With JavaScript disabled the thumbnail links directly to the full image.
+const preview = document.querySelector(".paper-dialog");
+if (preview?.showModal) {
+  for (const thumb of document.querySelectorAll(".preview")) {
+    thumb.setAttribute("aria-haspopup", "dialog");
+    thumb.addEventListener("click", (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      const paper = thumb.closest("article").querySelector(".paper");
+      const image = preview.querySelector("img");
+      image.alt = paper.querySelector("h3").textContent.trim();
+      image.src = thumb.href;
+      preview.querySelector("a").href = paper.href;
+      preview.showModal();
+    });
+  }
+  preview.addEventListener("click", (event) => {
+    if (event.target === preview) preview.close();
+  });
+}

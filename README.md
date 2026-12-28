@@ -24,9 +24,24 @@ GitHub documents [site creation](https://docs.github.com/en/pages/getting-starte
 - To change the contact email, replace all occurrences across the four HTML files, including mail links.
 - Replace `assets/mo-liu.jpg` to change the portrait. The circular framing is controlled by CSS.
 
+## Replacing a publication screenshot
+
+Save the new header as a PNG, preferably at least 1,080 pixels wide. Include the title and author line with a small white margin. Open [assets/publications](https://github.com/liumoLM/liumolm.github.io/tree/main/assets/publications), choose **Add file → Upload files**, upload the PNG under the exact filename below and commit the change to `main`. Both languages use the same file. The lab research illustrations are separate.
+
+| Paper | Filename | Header source |
+| --- | --- | --- |
+| DrosGB | `drosgb.png` | [hLife](https://pmc.ncbi.nlm.nih.gov/articles/PMC13681706/) |
+| RNA virus mutational signatures | `rna-viruses.png` | [Molecular Biology and Evolution](https://pmc.ncbi.nlm.nih.gov/articles/PMC11796089/) |
+| Liver cancer atlas | `liver-cancer.png` | [Nature](https://doi.org/10.1038/s41586-024-07054-3) via a [public first-page reproduction](https://developer.cloud.tencent.com/article/2397531) |
+| mSigHdp | `msighdp.png` | [NAR Genomics and Bioinformatics](https://pmc.ncbi.nlm.nih.gov/articles/PMC9869330/) |
+| Topoisomerase IIα | `topoisomerase.png` | [PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC8795545/) |
+| Signature-QBiC | `signature-qbic.png` | [Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870974/) |
+
+The citation count, h-index and i10-index refer to the entire Google Scholar profile. To refresh them, update the numbers and date in the `scholar` section of both `index.html` and `zh.html`.
+
 ## Sources and artwork
 
 The biography, contact details and team information draw on the [institute profile](https://sfhi.gzhmu.edu.cn/info/1156/3073.htm) and [graduate school faculty page](https://yjs.gzhmu.edu.cn/info/1797/24852.htm), which also supplies the portrait. The selection of papers draws on [Google Scholar](https://scholar.google.com/citations?hl=en&user=02CFfJsAAAAJ&view_op=list_works&sortby=pubdate) and the linked journal records.
 
-The circular genome motifs and publication thumbnails are decorative illustrations. They use simulated patterns. DM Sans and Source Serif 4 are included with their open font licenses under `assets/fonts/`.
+The circular genome motifs and the lab research illustrations use simulated patterns. Publication headers are excerpts from the papers credited above. DM Sans and Source Serif 4 are included with their open font licenses under `assets/fonts/`.
 

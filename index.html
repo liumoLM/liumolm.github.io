@@ -168,6 +168,16 @@
             </svg>
           </a>
         </div>
+        <div class="scholar">
+          <ul class="metrics" aria-label="All-time Google Scholar metrics">
+            <li><strong>1,557</strong> Citations</li>
+            <li><strong>9</strong> h-index</li>
+            <li><strong>9</strong> i10-index</li>
+          </ul>
+          <a href="https://scholar.google.com/citations?user=02CFfJsAAAAJ&amp;hl=en">
+            Google Scholar · <time datetime="2026-12-28">Dec 28, 2026</time>
+          </a>
+        </div>
         <div class="filters" role="group" aria-label="Filter by topic" hidden>
           <button data-filter="0" aria-pressed="true">All</button>
           <button data-filter="1" aria-pressed="false">Cancer genomics</button>
@@ -175,40 +185,11 @@
           <button data-filter="3" aria-pressed="false">Methods</button>
         </div>
         <div id="papers" aria-live="polite">
-          <article data-topic="1">
-            <a class="paper" href="https://doi.org/10.1136/gutjnl-2026-338227">
-              <img loading="lazy" width="140" height="84" src="assets/paper0.svg" alt="" />
-              <div>
-                <div class="journal">
-                  Gut
-                  <span>2026</span>
-                </div>
-                <h3>
-                  Clonal diversity underpins distinct modes of recurrence in hepatocellular carcinoma: the
-                  PLANet cohort study
-                </h3>
-                <div class="authors">
-                  Zhang Y, Sekar K, Phua CZJ, …,
-                  <strong>Liu M</strong>, et al.
-                </div>
-              </div>
-              <svg
-                class="i"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="1.8"
-              >
-                <path d="M5 19 19 5M6 5h13v13" />
-              </svg>
-            </a>
-          </article>
           <article data-topic="2">
+            <a class="preview" href="assets/publications/drosgb.png" aria-label="Enlarge paper header · DrosGB">
+              <img loading="lazy" width="1660" height="547" src="assets/publications/drosgb.png" alt="" />
+            </a>
             <a class="paper" href="https://doi.org/10.1016/j.hlife.2026.02.003">
-              <img loading="lazy" width="140" height="84" src="assets/paper1.svg" alt="" />
               <div>
                 <div class="journal">
                   hLife
@@ -238,8 +219,10 @@
             </a>
           </article>
           <article data-topic="2">
+            <a class="preview" href="assets/publications/rna-viruses.png" aria-label="Enlarge paper header · Molecular Biology and Evolution">
+              <img loading="lazy" width="1572" height="492" src="assets/publications/rna-viruses.png" alt="" />
+            </a>
             <a class="paper" href="https://doi.org/10.1093/molbev/msaf009">
-              <img loading="lazy" width="140" height="84" src="assets/paper2.svg" alt="" />
               <div>
                 <div class="journal">
                   Molecular Biology and Evolution
@@ -269,8 +252,10 @@
             </a>
           </article>
           <article data-topic="1">
+            <a class="preview" href="assets/publications/liver-cancer.png" aria-label="Enlarge paper header · Nature">
+              <img loading="lazy" width="1080" height="365" src="assets/publications/liver-cancer.png" alt="" />
+            </a>
             <a class="paper" href="https://doi.org/10.1038/s41586-024-07054-3">
-              <img loading="lazy" width="140" height="84" src="assets/paper3.svg" alt="" />
               <div>
                 <div class="journal">
                   Nature
@@ -297,8 +282,10 @@
             </a>
           </article>
           <article data-topic="3">
+            <a class="preview" href="assets/publications/msighdp.png" aria-label="Enlarge paper header · mSigHdp">
+              <img loading="lazy" width="1608" height="473" src="assets/publications/msighdp.png" alt="" />
+            </a>
             <a class="paper" href="https://doi.org/10.1093/nargab/lqad005">
-              <img loading="lazy" width="140" height="84" src="assets/paper4.svg" alt="" />
               <div>
                 <div class="journal">
                   NAR Genomics and Bioinformatics
@@ -326,8 +313,10 @@
             </a>
           </article>
           <article data-topic="1">
+            <a class="preview" href="assets/publications/topoisomerase.png" aria-label="Enlarge paper header · PNAS">
+              <img loading="lazy" width="1590" height="343" src="assets/publications/topoisomerase.png" alt="" />
+            </a>
             <a class="paper" href="https://doi.org/10.1073/pnas.2114024119">
-              <img loading="lazy" width="140" height="84" src="assets/paper5.svg" alt="" />
               <div>
                 <div class="journal">
                   PNAS
@@ -357,8 +346,10 @@
             </a>
           </article>
           <article data-topic="3">
+            <a class="preview" href="assets/publications/signature-qbic.png" aria-label="Enlarge paper header · Scientific Reports">
+              <img loading="lazy" width="1445" height="353" src="assets/publications/signature-qbic.png" alt="" />
+            </a>
             <a class="paper" href="https://doi.org/10.1038/s41598-021-82910-0">
-              <img loading="lazy" width="140" height="84" src="assets/paper6.svg" alt="" />
               <div>
                 <div class="journal">
                   Scientific Reports
@@ -388,6 +379,13 @@
           </article>
         </div>
       </section>
+      <dialog class="paper-dialog" aria-label="Paper header">
+        <div>
+          <a class="textlink" href="#publications">Read article ↗</a>
+          <form method="dialog"><button autofocus>Close ×</button></form>
+        </div>
+        <img alt="" />
+      </dialog>
       <section class="tint" id="about">
         <div class="wrap block split">
           <h2>About me</h2>
